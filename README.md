@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Spoorthi! 👋
 
-<!--
-**Spoorthire/Spoorthire** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring AI/ML Engineer | Data Analyst | Python Developer
 
-Here are some ideas to get you started:
+🎓 B.Tech Graduate in Artificial Intelligence and Machine Learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💡 Passionate about Artificial Intelligence, Machine Learning, Data Analytics and Generative AI.
+
+### 🛠️ Technical Skills
+- Python
+- SQL
+- Excel
+- Power BI
+- Pandas & NumPy
+- Machine Learning
+- Scikit-learn
+- NLP
+- FastAPI
+- React
+
+### 🚀 Featured Projects
+
+1. Smart AI Resume Analyzer
+2. UPI Fraud Transaction Detection
+3. Employee Performance Prediction using XGBoost
+4. Telecom Customer Churn Analytics Dashboard
+5. AI-Powered Healthcare Report Explainer
+
+### 🎯 Career Interests
+AI/ML Engineering | Data Analytics | Data Science | Generative AI
+
+### 📫 Connect With Me
+Email: spoorthireddy2020@gmail.com
